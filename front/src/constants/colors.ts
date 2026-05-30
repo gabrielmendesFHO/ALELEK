@@ -1,0 +1,58 @@
+// ─── Color palette ───────────────────────────────────────────────────────────
+export const COLORS = {
+  navy:       "#0f2340",
+  navyMid:    "#1a3358",
+  navyHover:  "#243f6b",
+  blue:       "#1d6fa4",
+  blueLight:  "#dbeafe",
+  teal:       "#0d9488",
+  tealLight:  "#ccfbf1",
+  green:      "#16a34a",
+  greenLight: "#dcfce7",
+  greenDark:  "#166534",
+  red:        "#dc2626",
+  redLight:   "#fee2e2",
+  redDark:    "#991b1b",
+  amber:      "#d97706",
+  amberLight: "#fef3c7",
+  amberDark:  "#92400e",
+  gray50:     "#f8fafc",
+  gray100:    "#f1f5f9",
+  gray200:    "#e2e8f0",
+  gray300:    "#cbd5e1",
+  gray400:    "#94a3b8",
+  gray500:    "#64748b",
+  gray600:    "#475569",
+  gray700:    "#334155",
+  gray900:    "#0f172a",
+  white:      "#ffffff",
+};
+
+// ─── Reusable styles ─────────────────────────────────────────────────────────
+export const STYLES = {
+  inputBase: {
+    padding: "10px 14px",
+    borderRadius: 8,
+    border: `1.5px solid ${COLORS.gray200}`,
+    fontSize: 14,
+    color: COLORS.gray900,
+    boxSizing: "border-box" as const,
+    outline: "none" as const,
+    fontFamily: "inherit",
+  },
+  labelBase: {
+    display: "block" as const,
+    fontSize: 13,
+    fontWeight: 500,
+    color: COLORS.gray700,
+    marginBottom: 6,
+  },
+  buttonBase: {
+    border: "none",
+    borderRadius: 8,
+    fontSize: 14,
+    fontWeight: 600,
+    cursor: "pointer",
+    transition: "all 0.2s ease",
+  },
+};

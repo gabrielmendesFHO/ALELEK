@@ -1,0 +1,46 @@
+# Ambiente Virtual Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# Uploads
+uploads/
+
+# Frontend
+front/node_modules/
+front/.dist/
+front/.buildCache/
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+*.cache
