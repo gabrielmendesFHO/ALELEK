@@ -44,3 +44,5 @@ logs/
 # Cache
 .cache/
 *.cache
+back/.env
+back/.env.example
